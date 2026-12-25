@@ -1,31 +1,16 @@
-# Concepto «Un día»
+<!-- Foto quieta para la revista y las tarjetas del perfil: <img src="https://raw.githubusercontent.com/FrankUsqAbant/concepto-un-dia/main/docs/preview.webp"> -->
 
-<a href="https://concepto-un-dia.pages.dev/">
-  <img src="docs/preview.webp" alt="Un cielo en WebGL que cambia del amanecer a la noche" width="100%">
-</a>
+<p align="center"><a href="https://concepto-un-dia.pages.dev/">
+  <picture>
+    <source media="(max-width: 480px)" srcset="https://raw.githubusercontent.com/FrankUsqAbant/concepto-un-dia/main/docs/readme/portada-movil.svg">
+    <source media="(min-width: 1300px)" srcset="https://raw.githubusercontent.com/FrankUsqAbant/concepto-un-dia/main/docs/readme/portada.svg" width="838" height="524">
+    <img src="https://raw.githubusercontent.com/FrankUsqAbant/concepto-un-dia/main/docs/readme/portada.svg" width="100%" alt="Alguien arrastra el sol y el cielo de la web pasa del amanecer a la noche. Toca para abrirla.">
+  </picture>
+</a></p>
 
-**[Ver la página](https://concepto-un-dia.pages.dev/)**
+<p align="center">
+  <a href="https://concepto-un-dia.pages.dev/"><img src="https://raw.githubusercontent.com/FrankUsqAbant/concepto-un-dia/main/docs/readme/b-sol.svg" height="42" alt="Arrastra el sol"></a>&nbsp;
+  <a href="https://github.com/FrankUsqAbant/concepto-un-dia/blob/main/docs/DETALLES.md"><img src="https://raw.githubusercontent.com/FrankUsqAbant/concepto-un-dia/main/docs/readme/b-detalles.svg" height="42" alt="Cómo está hecho"></a>
+</p>
 
-Segundo diseño del portafolio de Frank Abanto: un cielo en WebGL que cambia del amanecer a la noche.
-
-- **El cursor es viento.** Las nubes se abren a su paso. Arrastra el sol, o usa el control accesible, para cambiar la hora del día.
-- **Ligera y privada.** Un solo `index.html` de 33 KB, sin build ni dependencias. Fuentes e imágenes propias y nada guardado en el navegador.
-- **Se adapta.** Si el equipo va lento, baja la resolución del cielo. Con `?nogl` usa un degradado CSS y respeta el movimiento reducido.
-
-## Estructura
-
-```
-sitio/     lo que se publica: index.html, _headers (seguridad), img/, fonts/
-scripts/   pruebas de escritorio y móvil (capturas.mjs)
-docs/      vista previa de este README
-.github/   las mismas pruebas, automáticas en GitHub
-```
-
-## Probar y publicar
-
-```bash
-python -m http.server 4173 -d sitio
-npx wrangler pages deploy sitio --project-name concepto-un-dia --branch main
-```
-
-Cada cambio en `sitio/` lanza las pruebas en GitHub Actions (escritorio, móvil, `?nogl` y movimiento reducido) con las cabeceras reales. Si editas el script de `index.html`, recalcula su huella `sha256` en `sitio/_headers`.
+<p align="center"><sub>Concepto de portafolio: un&nbsp;cielo que&nbsp;cambia con&nbsp;la&nbsp;hora&nbsp;del&nbsp;día.<br>Hecho por <a href="https://frank-abanto.pages.dev/">Frank Abanto</a></sub></p>
